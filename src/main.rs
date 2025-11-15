@@ -1716,7 +1716,7 @@ async fn process_block(db_conn: &AppState, block: &Block) -> Result<(), Box<dyn 
         })().await;
 
         if let Err(e) = result {
-            println!("❌ Transaction error: {}", e);
+            println!("Transaction error: {}", e);
             continue;
         }
     }
